@@ -5,7 +5,9 @@ Results
 Model
 Cross-validated macro F1
 TF-IDF + Logistic Regression (baseline) ----- 0.470
+
 MPNet embeddings + Logistic Regression ----- 0.756
+
 Ensemble (TF-IDF + MPNet) ----- 0.756
 
 
